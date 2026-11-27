@@ -1,5 +1,7 @@
 # Deskward
 
+> **Superseded by [riflo](https://github.com/batu3384/riflo).** This workspace was an early Tailscale-based exploration of remote desktop; riflo is the production architecture (QUIC/iroh transport, hardware video, iOS client). Kept public for reference.
+
 Self-hosted remote desktop platform. Rust core + Flutter UI.
 
 ## Workspace
